@@ -90,7 +90,7 @@ Le tabelle raccolgono 44 funzioni previste: le 24 iniziali e altre 20 per comple
 | F43 | Richiesta di revisione di una sospensione | Utente sospeso | Media | 1 gg |
 | F44 | Pagina di aiuto e domande frequenti | Utente generale | Bassa | 0,5 gg |
 
-**Totale delle 44 funzioni: 47,5 gg, cioè 190 ore stimate.** La base con priorità Critica richiede 12 gg; le funzioni con priorità Alta aggiungono 20,75 gg. Le funzioni Media e Bassa possono essere distribuite negli sviluppi successivi. Il totale è una stima delle funzioni elencate, non una scadenza garantita.
+
 
 
 ### Regole per far funzionare insieme le funzioni

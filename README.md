@@ -39,7 +39,7 @@ Le tabelle raccolgono 44 funzioni previste: le 24 iniziali e altre 20 per comple
 
 **Importanza:** Critica = necessaria per il percorso principale o per i controlli di sicurezza; Alta = importante nella prima versione; Media = da aggiungere dopo la base; Bassa = miglioramento successivo.
 
-**Tempo:** stima di lavoro per una persona. In questa tabella **1 gg corrisponde a 4 ore di lavoro scolastico**. Le durate comprendono la realizzazione della funzione e una prima prova. Non comprendono il collaudo completo, l’integrazione finale e la preparazione dei materiali di consegna.
+
 
 ### Funzionalità iniziali
 
